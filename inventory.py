@@ -1,4 +1,4 @@
-"""Stock tracking for a small made-up online shop."""
+"""Stock tracking for small made-up online shop."""
 
 LOW_STOCK_THRESHOLD = 7  # reorder when stock falls to this number or below
 
